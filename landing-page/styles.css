@@ -867,6 +867,59 @@ button { font-family: inherit; }
 
 .pricing-price { margin-bottom: 4px; }
 
+/* --- Price Highlight --- */
+.pricing-price-highlight {
+  background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 50%, #fff1f2 100%);
+  border: 2px solid var(--pink-300);
+  border-radius: var(--radius-lg);
+  padding: 20px 16px;
+  margin: 0 -4px 12px;
+  position: relative;
+  box-shadow: 0 0 24px rgba(236, 72, 153, 0.15), 0 0 48px rgba(236, 72, 153, 0.08);
+  animation: price-glow 2.5s ease-in-out infinite;
+}
+
+@keyframes price-glow {
+  0%, 100% { box-shadow: 0 0 24px rgba(236, 72, 153, 0.15), 0 0 48px rgba(236, 72, 153, 0.08); }
+  50% { box-shadow: 0 0 32px rgba(236, 72, 153, 0.25), 0 0 64px rgba(236, 72, 153, 0.15); }
+}
+
+.pricing-discount-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  color: var(--white);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 6px 16px;
+  border-radius: var(--radius-full);
+  margin-bottom: 8px;
+  animation: badge-bounce 2s ease-in-out infinite;
+}
+
+@keyframes badge-bounce {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+}
+
+.pricing-savings {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #16a34a;
+  margin-top: 6px;
+}
+
+/* --- Pulse CTA Button --- */
+.btn-pulse {
+  animation: fadeInUp 0.8s ease-out 0.4s both, cta-pulse 2s ease-in-out 1.2s infinite;
+}
+
+@keyframes cta-pulse {
+  0%, 100% { box-shadow: var(--shadow-button); }
+  50% { box-shadow: 0 8px 24px rgba(219, 39, 119, 0.3), 0 0 0 8px rgba(219, 39, 119, 0.1); }
+}
+
 .pricing-old-price {
   font-size: 0.88rem;
   color: var(--gray-400);
